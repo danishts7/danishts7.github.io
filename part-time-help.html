@@ -7,6 +7,9 @@
 <meta name="description" content="Danish Gul of Danishts is free after 5 PM Pakistan time for part-time IT support and e-commerce work: on-site in Karachi or remote worldwide.">
 <link rel="canonical" href="https://danishts.com/part-time-help.html">
 <link rel="alternate" hreflang="en" href="https://danishts.com/part-time-help.html">
+<link rel="alternate" hreflang="ur" href="https://danishts.com/ur/part-time-help.html">
+<link rel="alternate" hreflang="es" href="https://danishts.com/es/part-time-help.html">
+<link rel="alternate" hreflang="ar" href="https://danishts.com/ar/part-time-help.html">
 <link rel="alternate" hreflang="x-default" href="https://danishts.com/part-time-help.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Danishts">
@@ -115,7 +118,7 @@
 .pt-orb.o3{transform:rotate(110deg) translateX(var(--r));}
 .pt-orb.o4{transform:rotate(200deg) translateX(var(--r));}
 .pt-hero-photo{--r:205px;}
-.pt-fchip{position:absolute;display:block;white-space:nowrap;transform:translate(-50%,-50%);font:600 .85rem 'Inter',sans-serif;color:var(--text);background:rgba(14,21,40,.94);border:1px solid rgba(34,211,238,.55);border-radius:999px;padding:8px 16px;box-shadow:0 10px 24px -10px rgba(0,0,0,.8);animation:pt-counter 20s linear infinite;}
+.pt-fchip{position:absolute;left:0;top:0;display:block;white-space:nowrap;transform:translate(-50%,-50%);font:600 .85rem 'Inter',sans-serif;color:var(--text);background:rgba(14,21,40,.94);border:1px solid rgba(34,211,238,.55);border-radius:999px;padding:8px 16px;box-shadow:0 10px 24px -10px rgba(0,0,0,.8);animation:pt-counter 20s linear infinite;}
 .pt-fchip.amber{border-color:rgba(245,165,36,.65);color:var(--amber);}
 .pt-orb.o1 .pt-fchip{--a:70deg}.pt-orb.o2 .pt-fchip{--a:-20deg}.pt-orb.o3 .pt-fchip{--a:-110deg}.pt-orb.o4 .pt-fchip{--a:-200deg}
 @keyframes pt-orbit{to{transform:rotate(360deg);}}
@@ -214,6 +217,7 @@
       <li><a href="contact.html" class="cta-btn">Contact</a></li>
       <li class="nav-sep" aria-hidden="true"></li>
       <li><a href="https://www.fiverr.com/danishts" class="fiverr-btn" target="_blank" rel="noopener" title="Hire Danishts on Fiverr">Hire on Fiverr</a></li>
+        <li class="lang-switch" role="group" aria-label="Language"><a href="part-time-help.html" hreflang="en" lang="en" class="current" aria-current="true" title="English">EN</a><a href="ur/part-time-help.html" hreflang="ur" lang="ur" title="اردو">اردو</a><a href="es/part-time-help.html" hreflang="es" lang="es" title="Español">ES</a><a href="ar/part-time-help.html" hreflang="ar" lang="ar" title="العربية">العربية</a></li>
     </ul>
     <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </nav>
@@ -260,7 +264,7 @@
       <p>From 5&nbsp;PM Pakistan time, every evening, I am available for part-time IT and e-commerce work.</p>
     </div>
     <div class="pt-bar-wrap" aria-hidden="true">
-      <div class="pt-bar-top"><span class="pt-now" id="ptNow">Karachi now</span></div>
+      <div class="pt-bar-top"><span class="pt-now" id="ptNow" data-now="Karachi now">Karachi now</span></div>
       <div class="pt-bar">
         <div class="pt-free">Free after 5 PM</div>
         <div class="pt-needle" id="ptNeedle"></div>
@@ -273,7 +277,7 @@
         <span style="left:100%">12 AM</span>
       </div>
     </div>
-    <p class="sr-only" style="position:absolute;left:-9999px;">I am free after 5 PM Pakistan time.</p>
+    <p class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">I am free after 5 PM Pakistan time.</p>
   </div>
 </section>
 
@@ -446,11 +450,12 @@
     if (nd && nl) {
       nd.style.left = pct + '%';
       nl.style.left = Math.min(Math.max(pct, 8), 92) + '%';
-      nl.textContent = 'Karachi now: ' + new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Karachi', hour: 'numeric', minute: '2-digit', hour12: true }).format(now);
+      nl.textContent = nl.getAttribute('data-now') + ': ' + new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Karachi', hour: 'numeric', minute: '2-digit', hour12: true }).format(now);
     }
   } catch (e) {}
 })();
 </script>
+<script src="lang-suggest.js?v=20261150" defer></script>
 <script src="script.js?v=20261150"></script>
 </body>
 </html>
