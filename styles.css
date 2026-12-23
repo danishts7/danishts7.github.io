@@ -585,3 +585,23 @@ a.ab-cert:hover{border-color:var(--cyan);transform:translateY(-2px);}
 .dl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
 .dl-grid .dl-box{margin:0;}
 @media (max-width:560px){.dl-box{flex-direction:column;gap:12px;padding:18px;}}
+
+/* ---------- Header: six menu items (Part-Time Hire added) ---------- */
+.nav-links a{white-space:nowrap;}
+@media (min-width:1025px) and (max-width:1280px){
+  .nav-links{gap:4px;}
+  .nav-links a{padding:8px 10px;}
+  .nav-links .cta-btn{padding:9px 14px;}
+  .nav-links .nav-sep{margin:0 2px;}
+}
+@media (min-width:861px) and (max-width:1024px){
+  .nav-links{position:fixed;top:72px;right:0;left:0;background:var(--bg);flex-direction:column;align-items:stretch;gap:8px;padding:16px;border-bottom:1px solid var(--line);transform:translateY(-150%);transition:transform .25s ease;}
+  .nav-links.open{transform:translateY(0);}
+  .nav-links a{padding:14px 16px;border-bottom:1px solid var(--line);border-radius:0;}
+  .nav-links .cta-btn{padding:9px 18px;}
+  .nav-links .nav-sep{display:none;}
+  .nav-links .fiverr-btn{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 16px;font-size:0.95rem;}
+  .burger{display:flex;}
+  .nav-search-li{display:none;}
+  .nav-search-m{display:inline-flex;}
+}
